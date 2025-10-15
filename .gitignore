@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+*.db
+outputs/
+.vscode/
+.DS_Store
